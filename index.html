@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Money Transfer</title>
+    <link rel="stylesheet" href="./src/output.css" />
+  </head>
+  <body>
+    <section
+      class="max-w-[460px] h-[850px] m-auto mt-5 bg-gray-300 border border-[12px] border-gray-800 rounded-3xl"
+    >
+      <div class="toast toast-center mb-18">
+        <div
+          id="invalidNumber"
+          class="alert alert-info text-lg font-bold text-gray-400 bg-red-800 border-none"
+          hidden
+        >
+          <span>Please Enter The Valid Mobile Number..!</span>
+        </div>
+        <div
+          id="pinNotMatch"
+          class="alert alert-info text-lg font-bold text-gray-400 bg-red-800 border-none"
+          hidden
+        >
+          <span>Please Enter The Right PIN..!</span>
+        </div>
+        <div
+          id="amountAlart"
+          class="alert alert-info text-lg font-bold text-gray-400 bg-red-800 border-none"
+          hidden
+        >
+          <span>Please Enter Your Amount..!</span>
+        </div>
+        <div
+          id="insufficientBalance"
+          class="alert alert-info text-lg font-bold text-gray-400 bg-red-800 border-none"
+          hidden
+        >
+          <span>Insufficient Balance..!</span>
+        </div>
+        <div
+          id="addSuccessfully"
+          class="alert alert-success text-lg font-semibold text-green-300 bg-green-800 border-none"
+          hidden
+        >
+          <span>Add Money Successfully.</span>
+        </div>
+        <div
+          id="sendSuccessfully"
+          class="alert alert-success text-lg font-semibold text-green-300 bg-green-800 border-none"
+          hidden
+        >
+          <span>Send Money Successfully.</span>
+        </div>
+      </div>
+      <div class="w-full text-center text-3xl font-bold capitalize mt-10">
+        <h1 class="text-gray-950 inline-block border-b-3 pb-1.5">
+          Money Transfer
+        </h1>
+      </div>
+      <div
+        class="my-5 mx-15 text-center uppercase font-bold py-5 bg-gray-400 rounded-2xl"
+      >
+        <h2 class="text-black text-2xl mb-2">Total amount</h2>
+        <span id="totalAmount" class="text-4xl text-teal-900">500</span>
+      </div>
+      <div class="mx-10 flex justify-around">
+        <button
+          id="addMoneyShow"
+          class="text-white font-semibold uppercase bg-gray-900 rounded-xl py-4 px-6 cursor-pointer"
+        >
+          Add money
+        </button>
+        <button
+          id="sendMoneyShow"
+          class="text-white font-semibold uppercase bg-gray-900 rounded-xl py-4 px-6 cursor-pointer"
+        >
+          Send money
+        </button>
+      </div>
+      <div class="text-black mx-5 my-4 p-8 bg-gray-400 rounded-2xl">
+        <h3 class="font-semibold p-1">Mobile Number</h3>
+        <input
+          id="numberInput"
+          type="text"
+          placeholder="Enter Mobile Number"
+          class="w-full outline-0 border-2 border-gray-500 p-2 rounded-[8px]"
+        />
+        <h3 class="font-semibold p-1 mt-2">Add Amount</h3>
+        <input
+          id="addAmountInput"
+          type="text"
+          placeholder="Enter Your Amount"
+          class="w-full outline-0 border-2 border-gray-500 p-2 mb-2 rounded-[8px]"
+        />
+        <h3 class="font-semibold p-1">PIN Number</h3>
+        <input
+          id="passwordInput"
+          type="password"
+          placeholder="Enter Your PIN"
+          class="w-full outline-0 border-2 border-gray-500 p-2 rounded-[8px]"
+        />
+        <button
+          id="addMoneyHide"
+          class="text-white font-semibold uppercase bg-teal-900 rounded-xl mt-5 py-4 px-6 w-full cursor-pointer"
+          hidden
+        >
+          Add money
+        </button>
+        <button
+          id="sendMoneyHide"
+          class="text-white font-semibold uppercase bg-teal-900 rounded-xl mt-5 py-4 px-6 w-full cursor-pointer"
+          hidden
+        >
+          Send money
+        </button>
+      </div>
+    </section>
+
+    <script src="./js/script.js"></script>
+  </body>
+</html>
